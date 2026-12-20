@@ -1,0 +1,6 @@
+work/
+out/
+vendor/*.pkg.tar.zst
+vendor/manifest.env
+*.iso
+*.sha256
